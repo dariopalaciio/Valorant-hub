@@ -1,0 +1,89 @@
+h1::first-letter,
+h2::first-letter,
+h3::first-letter {
+    font-size: 115%;
+}
+nav {
+    display: flex;
+    gap: 40px;
+    background-color: #0f1923;
+    padding: 15px 0;
+    width: 100%;
+    justify-content: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #ff4655;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+
+    margin-top: 70px; 
+}
+
+header h1 {
+    color: #ff4655;
+    margin: 0;
+}
+
+body {
+    background-color: #0d1117;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 40px; 
+}
+
+h2, h3 {
+    color: #ff4655;
+}
+.contenedor-armas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tarjeta-arma {
+    background-color: #111;
+    border: 2px solid #ff4655;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.tarjeta-arma img {
+    width: 180px;
+    height: auto;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+.tarjeta-arma h4 {
+    margin-top: 10px;
+    color: #ff4655;
+}

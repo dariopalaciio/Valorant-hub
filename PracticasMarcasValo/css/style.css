@@ -1,0 +1,66 @@
+h1::first-letter,
+h2::first-letter,
+h3::first-letter {
+    font-size: 115%;
+}
+/* MENÚ */
+nav {
+    display: flex;
+    gap: 40px;
+    background-color: #0f1923;
+    padding: 15px 0;
+    width: 100%;
+    justify-content: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* ENLACES DEL MENÚ */
+nav a {
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #ff4655;
+}
+
+/* CABECERA */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+
+    margin-top: 70px; /* ESPACIO EXACTO PARA QUE NO LO TAPE EL MENÚ */
+}
+
+
+header h1 {
+    color: #ff4655;
+    margin: 0;
+}
+
+/* CONTENIDO GENERAL */
+body {
+    background-color: #0d1117;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* SECCIONES */
+section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 40px; /* pequeño margen para separar del header */
+}
+
+h2, h3 {
+    color: #ff4655;
+}
